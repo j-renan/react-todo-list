@@ -1,4 +1,5 @@
 import { useState } from "react";
+import "./App.css";
 
 function App() {
 
@@ -47,75 +48,74 @@ function App() {
     }
 
     return (
-        <div>
+        <div className="container">
             <h1>Lista de Tarefas</h1>
 
-            <input
-                type="text"
-                value={texto}
-                onChange={(e) => setTexto(e.target.value)}
-                onKeyDown={(e) => {
-                    if (e.key === "Enter") {
-                        adicionarTarefa();
-                    }
-                }}
-                placeholder="Digite uma tarefa"
-            />
+            <div className="formulario">
+                <input
+                    type="text"
+                    value={texto}
+                    onChange={(e) => setTexto(e.target.value)}
+                    onKeyDown={(e) => {
+                        if (e.key === "Enter") {
+                            adicionarTarefa();
+                        }
+                    }}
+                    placeholder="Digite uma tarefa"
+                />                
 
-            <p>
+                <button onClick={adicionarTarefa}>
+                    Adicionar
+                </button>
+
+            </div>
+
+            <p className="digitado">
                 Você digitou: {texto}
             </p>
 
-            <button onClick={adicionarTarefa}>
-                Adicionar
-            </button>
-
             {
                 tarefas.length === 0 &&
-                <p>Nenhuma tarefa cadastrada.</p>
+                <p className="vazio">Nenhuma tarefa cadastrada.</p>
             }
 
-            <ul>
+            <ul className="lista">
                 {tarefas.map((tarefa, indice) => (
-                    <li 
-                    key={indice}
-                    style={{ marginBottom: "10px" }}>
+                    <li
+                        key={indice}
+                        className="item">
                         <span
-                            style={{
-                                textDecoration:
-                                    tarefa.concluida
-                                        ? "line-through"
-                                        : "none"
-                            }}
+                            className={
+                                tarefa.concluida
+                                    ? "concluida"
+                                    : ""
+                            }
                         >
                             {tarefa.texto}
                         </span>
 
-                        <button
-                            onClick={() => concluirTarefa(indice)}
-                        >
-                            {
-                                tarefa.concluida
-                                    ? "Desfazer"
-                                    : "Concluir"
-                            }
-                        </button>
-
-                        <button onClick={
-                            () => {
-                                if (window.confirm("Tem certeza que deseja remover essa tarefa?")) {
-                                    removerTarefa(indice)
+                        <div className="acoes">
+                            <button
+                                onClick={() => concluirTarefa(indice)}
+                            >
+                                {
+                                    tarefa.concluida
+                                        ? "Desfazer"
+                                        : "Concluir"
                                 }
-                            }
-                        }
-                            style={{ marginLeft: "10px" }}>
-                            Remover
-                        </button>
+                            </button>
+
+                            <button
+                                onClick={() => removerTarefa(indice)}
+                            >
+                                Remover
+                            </button>
+                        </div>
                     </li>
                 ))}
             </ul>
 
-            <p>Total tarefas: {tarefas.length}</p>
+            <p className="digitado">Total tarefas: {tarefas.length}</p>
 
             <button onClick={limparTarefas}>
                 Limpar Tarefas

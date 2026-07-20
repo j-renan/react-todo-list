@@ -17413,6 +17413,7 @@ var parcelHelpers = require("@parcel/transformer-js/src/esmodule-helpers.js");
 parcelHelpers.defineInteropFlag(exports);
 var _jsxDevRuntime = require("react/jsx-dev-runtime");
 var _react = require("react");
+var _appCss = require("./App.css");
 var _s = $RefreshSig$();
 function App() {
     _s();
@@ -17452,101 +17453,115 @@ function App() {
         setTarefas(novaLista);
     }
     return /*#__PURE__*/ (0, _jsxDevRuntime.jsxDEV)("div", {
+        className: "container",
         children: [
             /*#__PURE__*/ (0, _jsxDevRuntime.jsxDEV)("h1", {
                 children: "Lista de Tarefas"
             }, void 0, false, {
                 fileName: "src/App.jsx",
-                lineNumber: 51,
+                lineNumber: 52,
                 columnNumber: 13
             }, this),
-            /*#__PURE__*/ (0, _jsxDevRuntime.jsxDEV)("input", {
-                type: "text",
-                value: texto,
-                onChange: (e)=>setTexto(e.target.value),
-                onKeyDown: (e)=>{
-                    if (e.key === "Enter") adicionarTarefa();
-                },
-                placeholder: "Digite uma tarefa"
-            }, void 0, false, {
+            /*#__PURE__*/ (0, _jsxDevRuntime.jsxDEV)("div", {
+                className: "formulario",
+                children: [
+                    /*#__PURE__*/ (0, _jsxDevRuntime.jsxDEV)("input", {
+                        type: "text",
+                        value: texto,
+                        onChange: (e)=>setTexto(e.target.value),
+                        onKeyDown: (e)=>{
+                            if (e.key === "Enter") adicionarTarefa();
+                        },
+                        placeholder: "Digite uma tarefa"
+                    }, void 0, false, {
+                        fileName: "src/App.jsx",
+                        lineNumber: 55,
+                        columnNumber: 17
+                    }, this),
+                    /*#__PURE__*/ (0, _jsxDevRuntime.jsxDEV)("button", {
+                        onClick: adicionarTarefa,
+                        children: "Adicionar"
+                    }, void 0, false, {
+                        fileName: "src/App.jsx",
+                        lineNumber: 67,
+                        columnNumber: 17
+                    }, this)
+                ]
+            }, void 0, true, {
                 fileName: "src/App.jsx",
-                lineNumber: 53,
+                lineNumber: 54,
                 columnNumber: 13
             }, this),
             /*#__PURE__*/ (0, _jsxDevRuntime.jsxDEV)("p", {
+                className: "digitado",
                 children: [
                     "Voc\xea digitou: ",
                     texto
                 ]
             }, void 0, true, {
                 fileName: "src/App.jsx",
-                lineNumber: 65,
-                columnNumber: 13
-            }, this),
-            /*#__PURE__*/ (0, _jsxDevRuntime.jsxDEV)("button", {
-                onClick: adicionarTarefa,
-                children: "Adicionar"
-            }, void 0, false, {
-                fileName: "src/App.jsx",
-                lineNumber: 69,
+                lineNumber: 73,
                 columnNumber: 13
             }, this),
             tarefas.length === 0 && /*#__PURE__*/ (0, _jsxDevRuntime.jsxDEV)("p", {
+                className: "vazio",
                 children: "Nenhuma tarefa cadastrada."
             }, void 0, false, {
                 fileName: "src/App.jsx",
-                lineNumber: 75,
+                lineNumber: 79,
                 columnNumber: 17
             }, this),
             /*#__PURE__*/ (0, _jsxDevRuntime.jsxDEV)("ul", {
+                className: "lista",
                 children: tarefas.map((tarefa, indice)=>/*#__PURE__*/ (0, _jsxDevRuntime.jsxDEV)("li", {
-                        style: {
-                            marginBottom: "10px"
-                        },
+                        className: "item",
                         children: [
                             /*#__PURE__*/ (0, _jsxDevRuntime.jsxDEV)("span", {
-                                style: {
-                                    textDecoration: tarefa.concluida ? "line-through" : "none"
-                                },
+                                className: tarefa.concluida ? "concluida" : "",
                                 children: tarefa.texto
                             }, void 0, false, {
                                 fileName: "src/App.jsx",
-                                lineNumber: 83,
+                                lineNumber: 87,
                                 columnNumber: 25
                             }, this),
-                            /*#__PURE__*/ (0, _jsxDevRuntime.jsxDEV)("button", {
-                                onClick: ()=>concluirTarefa(indice),
-                                children: tarefa.concluida ? "Desfazer" : "Concluir"
-                            }, void 0, false, {
+                            /*#__PURE__*/ (0, _jsxDevRuntime.jsxDEV)("div", {
+                                className: "acoes",
+                                children: [
+                                    /*#__PURE__*/ (0, _jsxDevRuntime.jsxDEV)("button", {
+                                        onClick: ()=>concluirTarefa(indice),
+                                        children: tarefa.concluida ? "Desfazer" : "Concluir"
+                                    }, void 0, false, {
+                                        fileName: "src/App.jsx",
+                                        lineNumber: 98,
+                                        columnNumber: 29
+                                    }, this),
+                                    /*#__PURE__*/ (0, _jsxDevRuntime.jsxDEV)("button", {
+                                        onClick: ()=>removerTarefa(indice),
+                                        children: "Remover"
+                                    }, void 0, false, {
+                                        fileName: "src/App.jsx",
+                                        lineNumber: 108,
+                                        columnNumber: 29
+                                    }, this)
+                                ]
+                            }, void 0, true, {
                                 fileName: "src/App.jsx",
-                                lineNumber: 94,
-                                columnNumber: 25
-                            }, this),
-                            /*#__PURE__*/ (0, _jsxDevRuntime.jsxDEV)("button", {
-                                onClick: ()=>{
-                                    if (window.confirm("Tem certeza que deseja remover essa tarefa?")) removerTarefa(indice);
-                                },
-                                style: {
-                                    marginLeft: "10px"
-                                },
-                                children: "Remover"
-                            }, void 0, false, {
-                                fileName: "src/App.jsx",
-                                lineNumber: 104,
+                                lineNumber: 97,
                                 columnNumber: 25
                             }, this)
                         ]
                     }, indice, true, {
                         fileName: "src/App.jsx",
-                        lineNumber: 80,
+                        lineNumber: 84,
                         columnNumber: 21
                     }, this))
             }, void 0, false, {
                 fileName: "src/App.jsx",
-                lineNumber: 78,
+                lineNumber: 82,
                 columnNumber: 13
             }, this),
             /*#__PURE__*/ (0, _jsxDevRuntime.jsxDEV)("p", {
+                className: "digitado",
                 children: [
                     "Total tarefas: ",
                     tarefas.length
@@ -17567,7 +17582,7 @@ function App() {
         ]
     }, void 0, true, {
         fileName: "src/App.jsx",
-        lineNumber: 50,
+        lineNumber: 51,
         columnNumber: 9
     }, this);
 }
@@ -17582,7 +17597,7 @@ $RefreshReg$(_c, "App");
   globalThis.$RefreshReg$ = prevRefreshReg;
   globalThis.$RefreshSig$ = prevRefreshSig;
 }
-},{"react/jsx-dev-runtime":"dVPUn","@parcel/transformer-js/src/esmodule-helpers.js":"jnFvT","@parcel/transformer-react-refresh-wrap/lib/helpers/helpers.js":"7h6Pi","react":"jMk1U"}],"jnFvT":[function(require,module,exports,__globalThis) {
+},{"react/jsx-dev-runtime":"dVPUn","@parcel/transformer-js/src/esmodule-helpers.js":"jnFvT","@parcel/transformer-react-refresh-wrap/lib/helpers/helpers.js":"7h6Pi","react":"jMk1U","./App.css":"6n0o6"}],"jnFvT":[function(require,module,exports,__globalThis) {
 exports.interopDefault = function(a) {
     return a && a.__esModule ? a : {
         default: a
@@ -19890,6 +19905,6 @@ function $da9882e673ac146b$var$ErrorOverlay() {
     return null;
 }
 
-},{"@parcel/transformer-js/src/esmodule-helpers.js":"jnFvT"}]},["hiyDA","gYcKb"], "gYcKb", "parcelRequire3db1", {}, null, null, "http://localhost:1234")
+},{"@parcel/transformer-js/src/esmodule-helpers.js":"jnFvT"}],"6n0o6":[function() {},{}]},["hiyDA","gYcKb"], "gYcKb", "parcelRequire3db1", {}, null, null, "http://localhost:1234")
 
 //# sourceMappingURL=react-todo-list.ad93b51f.js.map

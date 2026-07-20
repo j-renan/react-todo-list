@@ -1,4 +1,17 @@
-3614
+3617
+98C:\Users\Instrutor\Documents\Desenvolvimento\GitHub\react-todo-list\node_modules\@msgpackr-extract134287603027009343 1
+114C:\Users\Instrutor\Documents\Desenvolvimento\GitHub\react-todo-list\node_modules\weak-lru-cache\tests\benchmark.js134287603068012587 0
+103C:\Users\Instrutor\Documents\Desenvolvimento\GitHub\react-todo-list\node_modules\semver\functions\eq.js134287603099211944 0
+120C:\Users\Instrutor\Documents\Desenvolvimento\GitHub\react-todo-list\node_modules\caniuse-lite\data\features\atob-btoa.js134287603131614406 0
+109C:\Users\Instrutor\Documents\Desenvolvimento\GitHub\react-todo-list\node_modules\@swc\helpers\esm\_extends.js134287603165085012 0
+148C:\Users\Instrutor\Documents\Desenvolvimento\GitHub\react-todo-list\node_modules\caniuse-lite\data\features\mdn-css-unicode-bidi-isolate-override.js134287603211456262 0
+114C:\Users\Instrutor\Documents\Desenvolvimento\GitHub\react-todo-list\node_modules\lmdb\dependencies\lz4\lib\lz4hc.h134287603170407325 0
+137C:\Users\Instrutor\Documents\Desenvolvimento\GitHub\react-todo-list\node_modules\react-dom\cjs\react-dom-server-legacy.node.production.js134287599746448533 0
+112C:\Users\Instrutor\Documents\Desenvolvimento\GitHub\react-todo-list\node_modules\caniuse-lite\data\regions\BA.js134287603136098415 0
+79C:\Users\Instrutor\Documents\Desenvolvimento\GitHub\react-todo-list\src\App.css134290463438155077 0
+129C:\Users\Instrutor\Documents\Desenvolvimento\GitHub\react-todo-list\node_modules\caniuse-lite\data\features\css-grid-animation.js134287603167179835 0
+103C:\Users\Instrutor\Documents\Desenvolvimento\GitHub\react-todo-list\node_modules\@lezer\lr\package.json134287603088599847 0
+111C:\Users\Instrutor\Documents\Desenvolvimento\GitHub\react-todo-list\node_modules\chrome-trace-event\LICENSE.txt134287603082798579 0
 80C:\Users\Instrutor\Documents\Desenvolvimento\GitHub\react-todo-list\package.json134287620589719229 0
 148C:\Users\Instrutor\Documents\Desenvolvimento\GitHub\react-todo-list\node_modules\msgpackr-extract\node_modules\.bin\node-gyp-build-optional-packages134287603247396958 0
 130C:\Users\Instrutor\Documents\Desenvolvimento\GitHub\react-todo-list\node_modules\@swc\helpers\_\_class_static_private_field_update134287603185514677 1
@@ -26,7 +39,7 @@
 127C:\Users\Instrutor\Documents\Desenvolvimento\GitHub\react-todo-list\node_modules\caniuse-lite\data\features\wasm-bulk-memory.js134287603241684281 0
 140C:\Users\Instrutor\Documents\Desenvolvimento\GitHub\react-todo-list\node_modules\react-dom\cjs\react-dom-server-legacy.browser.production.js134287599745819697 0
 112C:\Users\Instrutor\Documents\Desenvolvimento\GitHub\react-todo-list\node_modules\caniuse-lite\data\regions\AL.js134287603107175338 0
-72C:\Users\Instrutor\Documents\Desenvolvimento\GitHub\react-todo-list\dist134287917226339246 1
+72C:\Users\Instrutor\Documents\Desenvolvimento\GitHub\react-todo-list\dist134290463444248592 1
 110C:\Users\Instrutor\Documents\Desenvolvimento\GitHub\react-todo-list\node_modules\msgpackr-extract\package.json134287603081854255 0
 116C:\Users\Instrutor\Documents\Desenvolvimento\GitHub\react-todo-list\node_modules\type-fest\source\readonly-deep.d.ts134287603119114540 0
 119C:\Users\Instrutor\Documents\Desenvolvimento\GitHub\react-todo-list\node_modules\@swc\helpers\_\_ts_values\package.json134287603189831571 0
@@ -42,9 +55,9 @@
 109C:\Users\Instrutor\Documents\Desenvolvimento\GitHub\react-todo-list\node_modules\@parcel\packager-css\LICENSE134287603063968523 0
 80C:\Users\Instrutor\Documents\Desenvolvimento\GitHub\react-todo-list\node_modules134287603246924834 1
 121C:\Users\Instrutor\Documents\Desenvolvimento\GitHub\react-todo-list\node_modules\caniuse-lite\data\features\array-find.js134287603121711451 0
-71C:\Users\Instrutor\Documents\Desenvolvimento\GitHub\react-todo-list\src134287621082956079 1
+71C:\Users\Instrutor\Documents\Desenvolvimento\GitHub\react-todo-list\src134290405996729868 1
 126C:\Users\Instrutor\Documents\Desenvolvimento\GitHub\react-todo-list\node_modules\@parcel\optimizer-image\lib\ImageOptimizer.js134287603067673616 0
-79C:\Users\Instrutor\Documents\Desenvolvimento\GitHub\react-todo-list\src\App.jsx134287917216788269 0
+79C:\Users\Instrutor\Documents\Desenvolvimento\GitHub\react-todo-list\src\App.jsx134290463438102200 0
 133C:\Users\Instrutor\Documents\Desenvolvimento\GitHub\react-todo-list\node_modules\scheduler\cjs\scheduler-unstable_mock.development.js134287599744838690 0
 113C:\Users\Instrutor\Documents\Desenvolvimento\GitHub\react-todo-list\node_modules\node-gyp-build-optional-packages134287603082559643 1
 81C:\Users\Instrutor\Documents\Desenvolvimento\GitHub\react-todo-list\src\index.jsx134287614821272137 0
@@ -65,10 +78,6 @@
 90C:\Users\Instrutor\Documents\Desenvolvimento\GitHub\react-todo-list\node_modules\@mischnic134287603027009343 1
 134C:\Users\Instrutor\Documents\Desenvolvimento\GitHub\react-todo-list\node_modules\caniuse-lite\data\features\document-evaluate-xpath.js134287603188658280 0
 112C:\Users\Instrutor\Documents\Desenvolvimento\GitHub\react-todo-list\node_modules\@swc\helpers\_\_apply_decs_2311134287603182694721 1
-98C:\Users\Instrutor\Documents\Desenvolvimento\GitHub\react-todo-list\node_modules\@msgpackr-extract134287603027009343 1
-114C:\Users\Instrutor\Documents\Desenvolvimento\GitHub\react-todo-list\node_modules\weak-lru-cache\tests\benchmark.js134287603068012587 0
-103C:\Users\Instrutor\Documents\Desenvolvimento\GitHub\react-todo-list\node_modules\semver\functions\eq.js134287603099211944 0
-120C:\Users\Instrutor\Documents\Desenvolvimento\GitHub\react-todo-list\node_modules\caniuse-lite\data\features\atob-btoa.js134287603131614406 0
 175C:\Users\Instrutor\Documents\Desenvolvimento\GitHub\react-todo-list\node_modules\@parcel\core\test\fixtures\local-plugin-config-pkg\node_modules\parcel-config-local\index.json134287603183977027 0
 98C:\Users\Instrutor\Documents\Desenvolvimento\GitHub\react-todo-list\node_modules\tslib\SECURITY.md134287603089007541 0
 112C:\Users\Instrutor\Documents\Desenvolvimento\GitHub\react-todo-list\node_modules\@parcel\codeframe\test\fixtures134287603067418554 1
@@ -207,13 +216,6 @@
 98C:\Users\Instrutor\Documents\Desenvolvimento\GitHub\react-todo-list\node_modules\globals\readme.md134287603080531656 0
 95C:\Users\Instrutor\Documents\Desenvolvimento\GitHub\react-todo-list\node_modules\ordered-binary134287603096190402 1
 109C:\Users\Instrutor\Documents\Desenvolvimento\GitHub\react-todo-list\node_modules\@swc\helpers\_\_create_class134287603185770471 1
-106C:\Users\Instrutor\Documents\Desenvolvimento\GitHub\react-todo-list\node_modules\dotenv\lib\cli-options.js134287603067563295 0
-157C:\Users\Instrutor\Documents\Desenvolvimento\GitHub\react-todo-list\node_modules\node-gyp-build-optional-packages\node_modules\detect-libc\lib\detect-libc.js134287603069221729 0
-121C:\Users\Instrutor\Documents\Desenvolvimento\GitHub\react-todo-list\node_modules\@parcel\source-map\parcel_sourcemap_wasm134287603099363737 1
-114C:\Users\Instrutor\Documents\Desenvolvimento\GitHub\react-todo-list\node_modules\postcss-value-parser\package.json134287603086963831 0
-108C:\Users\Instrutor\Documents\Desenvolvimento\GitHub\react-todo-list\node_modules\semver\ranges\intersects.js134287603109425141 0
-137C:\Users\Instrutor\Documents\Desenvolvimento\GitHub\react-todo-list\node_modules\msgpackr-extract\node_modules\detect-libc\lib\process.js134287603083233229 0
-90C:\Users\Instrutor\Documents\Desenvolvimento\GitHub\react-todo-list\node_modules\type-fest134287603104106209 1
 131C:\Users\Instrutor\Documents\Desenvolvimento\GitHub\react-todo-list\node_modules\@swc\helpers\_\_sliced_to_array_loose\package.json134287603188708720 0
 116C:\Users\Instrutor\Documents\Desenvolvimento\GitHub\react-todo-list\node_modules\caniuse-lite\data\regions\alt-oc.js134287603114534406 0
 112C:\Users\Instrutor\Documents\Desenvolvimento\GitHub\react-todo-list\node_modules\semver\ranges\max-satisfying.js134287603114195784 0
@@ -240,6 +242,13 @@
 100C:\Users\Instrutor\Documents\Desenvolvimento\GitHub\react-todo-list\node_modules\scheduler\README.md134287599746074160 0
 130C:\Users\Instrutor\Documents\Desenvolvimento\GitHub\react-todo-list\node_modules\lmdb\dependencies\lmdb\libraries\liblmdb\module.h134287603171524987 0
 90C:\Users\Instrutor\Documents\Desenvolvimento\GitHub\react-todo-list\node_modules\term-size134287603091408280 1
+106C:\Users\Instrutor\Documents\Desenvolvimento\GitHub\react-todo-list\node_modules\dotenv\lib\cli-options.js134287603067563295 0
+157C:\Users\Instrutor\Documents\Desenvolvimento\GitHub\react-todo-list\node_modules\node-gyp-build-optional-packages\node_modules\detect-libc\lib\detect-libc.js134287603069221729 0
+121C:\Users\Instrutor\Documents\Desenvolvimento\GitHub\react-todo-list\node_modules\@parcel\source-map\parcel_sourcemap_wasm134287603099363737 1
+114C:\Users\Instrutor\Documents\Desenvolvimento\GitHub\react-todo-list\node_modules\postcss-value-parser\package.json134287603086963831 0
+108C:\Users\Instrutor\Documents\Desenvolvimento\GitHub\react-todo-list\node_modules\semver\ranges\intersects.js134287603109425141 0
+137C:\Users\Instrutor\Documents\Desenvolvimento\GitHub\react-todo-list\node_modules\msgpackr-extract\node_modules\detect-libc\lib\process.js134287603083233229 0
+90C:\Users\Instrutor\Documents\Desenvolvimento\GitHub\react-todo-list\node_modules\type-fest134287603104106209 1
 103C:\Users\Instrutor\Documents\Desenvolvimento\GitHub\react-todo-list\node_modules\update-browserslist-db134287603084692605 1
 112C:\Users\Instrutor\Documents\Desenvolvimento\GitHub\react-todo-list\node_modules\caniuse-lite\data\regions\SN.js134287603227328245 0
 113C:\Users\Instrutor\Documents\Desenvolvimento\GitHub\react-todo-list\node_modules\msgpackr-extract\src\extract.cpp134287603067079137 0
@@ -942,10 +951,6 @@
 107C:\Users\Instrutor\Documents\Desenvolvimento\GitHub\react-todo-list\node_modules\picomatch\lib\picomatch.js134287603082923957 0
 106C:\Users\Instrutor\Documents\Desenvolvimento\GitHub\react-todo-list\node_modules\@parcel\fs\lib\browser.js134287603070240997 0
 138C:\Users\Instrutor\Documents\Desenvolvimento\GitHub\react-todo-list\node_modules\react-dom\cjs\react-dom-server-legacy.node.development.js134287599746180167 0
-109C:\Users\Instrutor\Documents\Desenvolvimento\GitHub\react-todo-list\node_modules\@swc\helpers\esm\_extends.js134287603165085012 0
-148C:\Users\Instrutor\Documents\Desenvolvimento\GitHub\react-todo-list\node_modules\caniuse-lite\data\features\mdn-css-unicode-bidi-isolate-override.js134287603211456262 0
-114C:\Users\Instrutor\Documents\Desenvolvimento\GitHub\react-todo-list\node_modules\lmdb\dependencies\lz4\lib\lz4hc.h134287603170407325 0
-137C:\Users\Instrutor\Documents\Desenvolvimento\GitHub\react-todo-list\node_modules\react-dom\cjs\react-dom-server-legacy.node.production.js134287599746448533 0
 107C:\Users\Instrutor\Documents\Desenvolvimento\GitHub\react-todo-list\node_modules\@parcel\types-internal\src134287603101081838 1
 97C:\Users\Instrutor\Documents\Desenvolvimento\GitHub\react-todo-list\node_modules\chalk\index.d.ts134287603086085348 0
 133C:\Users\Instrutor\Documents\Desenvolvimento\GitHub\react-todo-list\node_modules\caniuse-lite\data\features\keyboardevent-charcode.js134287603206561504 0
@@ -1058,7 +1063,7 @@
 102C:\Users\Instrutor\Documents\Desenvolvimento\GitHub\react-todo-list\node_modules\@parcel\optimizer-svg134287603074735507 1
 107C:\Users\Instrutor\Documents\Desenvolvimento\GitHub\react-todo-list\node_modules\picomatch\lib\constants.js134287603067350070 0
 104C:\Users\Instrutor\Documents\Desenvolvimento\GitHub\react-todo-list\node_modules\picocolors\package.json134287603072772115 0
-83C:\Users\Instrutor\Documents\Desenvolvimento\GitHub\react-todo-list\dist\index.html134287672743947645 0
+83C:\Users\Instrutor\Documents\Desenvolvimento\GitHub\react-todo-list\dist\index.html134290413137145236 0
 152C:\Users\Instrutor\Documents\Desenvolvimento\GitHub\react-todo-list\node_modules\@parcel\workers\test\integration\workerfarm\resolve-shared-reference.js134287603121242422 0
 113C:\Users\Instrutor\Documents\Desenvolvimento\GitHub\react-todo-list\node_modules\picocolors\picocolors.browser.js134287603066216785 0
 112C:\Users\Instrutor\Documents\Desenvolvimento\GitHub\react-todo-list\node_modules\caniuse-lite\data\regions\PL.js134287603220616068 0
@@ -1618,8 +1623,8 @@
 106C:\Users\Instrutor\Documents\Desenvolvimento\GitHub\react-todo-list\node_modules\escalade\sync\index.d.mts134287603089806365 0
 111C:\Users\Instrutor\Documents\Desenvolvimento\GitHub\react-todo-list\node_modules\@parcel\core\src\assetUtils.js134287603119003993 0
 105C:\Users\Instrutor\Documents\Desenvolvimento\GitHub\react-todo-list\node_modules\escalade\sync\index.d.ts134287603092454959 0
-103C:\Users\Instrutor\Documents\Desenvolvimento\GitHub\react-todo-list\node_modules\escalade\sync\index.js134287603071049419 0
 112C:\Users\Instrutor\Documents\Desenvolvimento\GitHub\react-todo-list\node_modules\caniuse-lite\data\regions\LA.js134287603208425214 0
+103C:\Users\Instrutor\Documents\Desenvolvimento\GitHub\react-todo-list\node_modules\escalade\sync\index.js134287603071049419 0
 112C:\Users\Instrutor\Documents\Desenvolvimento\GitHub\react-todo-list\node_modules\caniuse-lite\data\regions\CA.js134287603145350565 0
 104C:\Users\Instrutor\Documents\Desenvolvimento\GitHub\react-todo-list\node_modules\escalade\sync\index.mjs134287603085195124 0
 104C:\Users\Instrutor\Documents\Desenvolvimento\GitHub\react-todo-list\node_modules\escalade\dist\index.mjs134287603082923957 0
@@ -1671,10 +1676,6 @@
 127C:\Users\Instrutor\Documents\Desenvolvimento\GitHub\react-todo-list\node_modules\caniuse-lite\data\features\publickeypinning.js134287603222336052 0
 102C:\Users\Instrutor\Documents\Desenvolvimento\GitHub\react-todo-list\node_modules\@parcel\types\LICENSE134287603063905962 0
 99C:\Users\Instrutor\Documents\Desenvolvimento\GitHub\react-todo-list\node_modules\clone\package.json134287603063894321 0
-112C:\Users\Instrutor\Documents\Desenvolvimento\GitHub\react-todo-list\node_modules\caniuse-lite\data\regions\BA.js134287603136098415 0
-129C:\Users\Instrutor\Documents\Desenvolvimento\GitHub\react-todo-list\node_modules\caniuse-lite\data\features\css-grid-animation.js134287603167179835 0
-103C:\Users\Instrutor\Documents\Desenvolvimento\GitHub\react-todo-list\node_modules\@lezer\lr\package.json134287603088599847 0
-111C:\Users\Instrutor\Documents\Desenvolvimento\GitHub\react-todo-list\node_modules\chrome-trace-event\LICENSE.txt134287603082798579 0
 118C:\Users\Instrutor\Documents\Desenvolvimento\GitHub\react-todo-list\node_modules\@lmdb\lmdb-win32-x64\node.abi108.node134287603086958072 0
 109C:\Users\Instrutor\Documents\Desenvolvimento\GitHub\react-todo-list\node_modules\chrome-trace-event\README.md134287603075022997 0
 104C:\Users\Instrutor\Documents\Desenvolvimento\GitHub\react-todo-list\node_modules\@swc\helpers\_\_type_of134287603190002328 1
@@ -2037,7 +2038,6 @@
 118C:\Users\Instrutor\Documents\Desenvolvimento\GitHub\react-todo-list\node_modules\caniuse-lite\data\features\colr-v1.js134287603149839989 0
 110C:\Users\Instrutor\Documents\Desenvolvimento\GitHub\react-todo-list\node_modules\baseline-browser-mapping\dist134287603090425637 1
 102C:\Users\Instrutor\Documents\Desenvolvimento\GitHub\react-todo-list\node_modules\base-x\src\index.d.ts134287603080851443 0
-126C:\Users\Instrutor\Documents\Desenvolvimento\GitHub\react-todo-list\node_modules\@swc\helpers\src\_interop_require_default.mjs134287603195135928 0
 95C:\Users\Instrutor\Documents\Desenvolvimento\GitHub\react-todo-list\node_modules\@parcel\fs\src134287603095216846 1
 134C:\Users\Instrutor\Documents\Desenvolvimento\GitHub\react-todo-list\node_modules\caniuse-lite\data\features\comparedocumentposition.js134287603150116034 0
 112C:\Users\Instrutor\Documents\Desenvolvimento\GitHub\react-todo-list\node_modules\@parcel\core\lib\BundleGraph.js134287603123106649 0
@@ -2662,6 +2662,7 @@
 111C:\Users\Instrutor\Documents\Desenvolvimento\GitHub\react-todo-list\node_modules\@swc\helpers\src\_inherits.mjs134287603194833701 0
 117C:\Users\Instrutor\Documents\Desenvolvimento\GitHub\react-todo-list\node_modules\@swc\helpers\src\_inherits_loose.mjs134287603194833701 0
 113C:\Users\Instrutor\Documents\Desenvolvimento\GitHub\react-todo-list\node_modules\@swc\helpers\src\_instanceof.mjs134287603195105886 0
+126C:\Users\Instrutor\Documents\Desenvolvimento\GitHub\react-todo-list\node_modules\@swc\helpers\src\_interop_require_default.mjs134287603195135928 0
 127C:\Users\Instrutor\Documents\Desenvolvimento\GitHub\react-todo-list\node_modules\@swc\helpers\src\_interop_require_wildcard.mjs134287603195135928 0
 121C:\Users\Instrutor\Documents\Desenvolvimento\GitHub\react-todo-list\node_modules\@swc\helpers\src\_is_native_function.mjs134287603195135928 0
 122C:\Users\Instrutor\Documents\Desenvolvimento\GitHub\react-todo-list\node_modules\@swc\helpers\src\_non_iterable_spread.mjs134287603195772636 0
@@ -3045,7 +3046,7 @@
 111C:\Users\Instrutor\Documents\Desenvolvimento\GitHub\react-todo-list\node_modules\@parcel\utils\src\ansi-html.js134287603086455680 0
 112C:\Users\Instrutor\Documents\Desenvolvimento\GitHub\react-todo-list\node_modules\@parcel\utils\src\bundle-url.js134287603091205507 0
 112C:\Users\Instrutor\Documents\Desenvolvimento\GitHub\react-todo-list\node_modules\@parcel\utils\src\collection.js134287603092755579 0
-104C:\Users\Instrutor\Documents\Desenvolvimento\GitHub\react-todo-list\dist\react-todo-list.ad93b51f.js.map134287917226003757 0
+104C:\Users\Instrutor\Documents\Desenvolvimento\GitHub\react-todo-list\dist\react-todo-list.ad93b51f.js.map134290463443718504 0
 108C:\Users\Instrutor\Documents\Desenvolvimento\GitHub\react-todo-list\node_modules\@parcel\utils\src\config.js134287603098113957 0
 112C:\Users\Instrutor\Documents\Desenvolvimento\GitHub\react-todo-list\node_modules\@parcel\utils\src\countLines.js134287603105098911 0
 110C:\Users\Instrutor\Documents\Desenvolvimento\GitHub\react-todo-list\node_modules\@parcel\utils\src\debounce.js134287603106539013 0
@@ -3612,4 +3613,6 @@
 122C:\Users\Instrutor\Documents\Desenvolvimento\GitHub\react-todo-list\node_modules\.bin\node-gyp-build-optional-packages.cmd134287603248084347 0
 92C:\Users\Instrutor\Documents\Desenvolvimento\GitHub\react-todo-list\node_modules\.bin\parcel134287603247597824 0
 112C:\Users\Instrutor\Documents\Desenvolvimento\GitHub\react-todo-list\node_modules\.bin\update-browserslist-db.ps1134287603247408291 0
-100C:\Users\Instrutor\Documents\Desenvolvimento\GitHub\react-todo-list\dist\react-todo-list.ad93b51f.js134287917225610980 0
+101C:\Users\Instrutor\Documents\Desenvolvimento\GitHub\react-todo-list\dist\react-todo-list.aa436662.css134290463443479415 0
+105C:\Users\Instrutor\Documents\Desenvolvimento\GitHub\react-todo-list\dist\react-todo-list.aa436662.css.map134290463443639435 0
+100C:\Users\Instrutor\Documents\Desenvolvimento\GitHub\react-todo-list\dist\react-todo-list.ad93b51f.js134290463443379447 0
