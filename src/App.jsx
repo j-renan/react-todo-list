@@ -1,5 +1,7 @@
 import { useState } from "react";
 import "./App.css";
+import TaskForm from "./components/TaskForm";
+import TaskList from "./components/TaskList";
 
 function App() {
 
@@ -51,7 +53,15 @@ function App() {
         <div className="container">
             <h1>Lista de Tarefas</h1>
 
-            <div className="formulario">
+            <TaskForm
+                texto={texto}
+                setTexto={setTexto}
+                adicionarTarefa={
+                    adicionarTarefa
+                }
+            />
+
+            {/* <div className="formulario">
                 <input
                     type="text"
                     value={texto}
@@ -68,7 +78,7 @@ function App() {
                     Adicionar
                 </button>
 
-            </div>
+            </div> */}
 
             <p className="digitado">
                 Você digitou: {texto}
@@ -79,7 +89,17 @@ function App() {
                 <p className="vazio">Nenhuma tarefa cadastrada.</p>
             }
 
-            <ul className="lista">
+            <TaskList
+                tarefas={tarefas}
+                concluirTarefa={
+                    concluirTarefa
+                }
+                removerTarefa={
+                    removerTarefa
+                }
+            />
+
+            {/* <ul className="lista">
                 {tarefas.map((tarefa, indice) => (
                     <li
                         key={indice}
@@ -113,7 +133,7 @@ function App() {
                         </div>
                     </li>
                 ))}
-            </ul>
+            </ul> */}
 
             <p className="digitado">Total tarefas: {tarefas.length}</p>
 

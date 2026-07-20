@@ -17414,6 +17414,10 @@ parcelHelpers.defineInteropFlag(exports);
 var _jsxDevRuntime = require("react/jsx-dev-runtime");
 var _react = require("react");
 var _appCss = require("./App.css");
+var _taskForm = require("./components/TaskForm");
+var _taskFormDefault = parcelHelpers.interopDefault(_taskForm);
+var _taskList = require("./components/TaskList");
+var _taskListDefault = parcelHelpers.interopDefault(_taskList);
 var _s = $RefreshSig$();
 function App() {
     _s();
@@ -17459,37 +17463,16 @@ function App() {
                 children: "Lista de Tarefas"
             }, void 0, false, {
                 fileName: "src/App.jsx",
-                lineNumber: 52,
+                lineNumber: 54,
                 columnNumber: 13
             }, this),
-            /*#__PURE__*/ (0, _jsxDevRuntime.jsxDEV)("div", {
-                className: "formulario",
-                children: [
-                    /*#__PURE__*/ (0, _jsxDevRuntime.jsxDEV)("input", {
-                        type: "text",
-                        value: texto,
-                        onChange: (e)=>setTexto(e.target.value),
-                        onKeyDown: (e)=>{
-                            if (e.key === "Enter") adicionarTarefa();
-                        },
-                        placeholder: "Digite uma tarefa"
-                    }, void 0, false, {
-                        fileName: "src/App.jsx",
-                        lineNumber: 55,
-                        columnNumber: 17
-                    }, this),
-                    /*#__PURE__*/ (0, _jsxDevRuntime.jsxDEV)("button", {
-                        onClick: adicionarTarefa,
-                        children: "Adicionar"
-                    }, void 0, false, {
-                        fileName: "src/App.jsx",
-                        lineNumber: 67,
-                        columnNumber: 17
-                    }, this)
-                ]
-            }, void 0, true, {
+            /*#__PURE__*/ (0, _jsxDevRuntime.jsxDEV)((0, _taskFormDefault.default), {
+                texto: texto,
+                setTexto: setTexto,
+                adicionarTarefa: adicionarTarefa
+            }, void 0, false, {
                 fileName: "src/App.jsx",
-                lineNumber: 54,
+                lineNumber: 56,
                 columnNumber: 13
             }, this),
             /*#__PURE__*/ (0, _jsxDevRuntime.jsxDEV)("p", {
@@ -17500,7 +17483,7 @@ function App() {
                 ]
             }, void 0, true, {
                 fileName: "src/App.jsx",
-                lineNumber: 73,
+                lineNumber: 83,
                 columnNumber: 13
             }, this),
             tarefas.length === 0 && /*#__PURE__*/ (0, _jsxDevRuntime.jsxDEV)("p", {
@@ -17508,56 +17491,16 @@ function App() {
                 children: "Nenhuma tarefa cadastrada."
             }, void 0, false, {
                 fileName: "src/App.jsx",
-                lineNumber: 79,
+                lineNumber: 89,
                 columnNumber: 17
             }, this),
-            /*#__PURE__*/ (0, _jsxDevRuntime.jsxDEV)("ul", {
-                className: "lista",
-                children: tarefas.map((tarefa, indice)=>/*#__PURE__*/ (0, _jsxDevRuntime.jsxDEV)("li", {
-                        className: "item",
-                        children: [
-                            /*#__PURE__*/ (0, _jsxDevRuntime.jsxDEV)("span", {
-                                className: tarefa.concluida ? "concluida" : "",
-                                children: tarefa.texto
-                            }, void 0, false, {
-                                fileName: "src/App.jsx",
-                                lineNumber: 87,
-                                columnNumber: 25
-                            }, this),
-                            /*#__PURE__*/ (0, _jsxDevRuntime.jsxDEV)("div", {
-                                className: "acoes",
-                                children: [
-                                    /*#__PURE__*/ (0, _jsxDevRuntime.jsxDEV)("button", {
-                                        onClick: ()=>concluirTarefa(indice),
-                                        children: tarefa.concluida ? "Desfazer" : "Concluir"
-                                    }, void 0, false, {
-                                        fileName: "src/App.jsx",
-                                        lineNumber: 98,
-                                        columnNumber: 29
-                                    }, this),
-                                    /*#__PURE__*/ (0, _jsxDevRuntime.jsxDEV)("button", {
-                                        onClick: ()=>removerTarefa(indice),
-                                        children: "Remover"
-                                    }, void 0, false, {
-                                        fileName: "src/App.jsx",
-                                        lineNumber: 108,
-                                        columnNumber: 29
-                                    }, this)
-                                ]
-                            }, void 0, true, {
-                                fileName: "src/App.jsx",
-                                lineNumber: 97,
-                                columnNumber: 25
-                            }, this)
-                        ]
-                    }, indice, true, {
-                        fileName: "src/App.jsx",
-                        lineNumber: 84,
-                        columnNumber: 21
-                    }, this))
+            /*#__PURE__*/ (0, _jsxDevRuntime.jsxDEV)((0, _taskListDefault.default), {
+                tarefas: tarefas,
+                concluirTarefa: concluirTarefa,
+                removerTarefa: removerTarefa
             }, void 0, false, {
                 fileName: "src/App.jsx",
-                lineNumber: 82,
+                lineNumber: 92,
                 columnNumber: 13
             }, this),
             /*#__PURE__*/ (0, _jsxDevRuntime.jsxDEV)("p", {
@@ -17568,7 +17511,7 @@ function App() {
                 ]
             }, void 0, true, {
                 fileName: "src/App.jsx",
-                lineNumber: 118,
+                lineNumber: 138,
                 columnNumber: 13
             }, this),
             /*#__PURE__*/ (0, _jsxDevRuntime.jsxDEV)("button", {
@@ -17576,13 +17519,13 @@ function App() {
                 children: "Limpar Tarefas"
             }, void 0, false, {
                 fileName: "src/App.jsx",
-                lineNumber: 120,
+                lineNumber: 140,
                 columnNumber: 13
             }, this)
         ]
     }, void 0, true, {
         fileName: "src/App.jsx",
-        lineNumber: 51,
+        lineNumber: 53,
         columnNumber: 9
     }, this);
 }
@@ -17597,7 +17540,7 @@ $RefreshReg$(_c, "App");
   globalThis.$RefreshReg$ = prevRefreshReg;
   globalThis.$RefreshSig$ = prevRefreshSig;
 }
-},{"react/jsx-dev-runtime":"dVPUn","@parcel/transformer-js/src/esmodule-helpers.js":"jnFvT","@parcel/transformer-react-refresh-wrap/lib/helpers/helpers.js":"7h6Pi","react":"jMk1U","./App.css":"6n0o6"}],"jnFvT":[function(require,module,exports,__globalThis) {
+},{"react/jsx-dev-runtime":"dVPUn","@parcel/transformer-js/src/esmodule-helpers.js":"jnFvT","@parcel/transformer-react-refresh-wrap/lib/helpers/helpers.js":"7h6Pi","react":"jMk1U","./App.css":"6n0o6","./components/TaskForm":"kJd1T","./components/TaskList":"2YbFv"}],"jnFvT":[function(require,module,exports,__globalThis) {
 exports.interopDefault = function(a) {
     return a && a.__esModule ? a : {
         default: a
@@ -19905,6 +19848,163 @@ function $da9882e673ac146b$var$ErrorOverlay() {
     return null;
 }
 
-},{"@parcel/transformer-js/src/esmodule-helpers.js":"jnFvT"}],"6n0o6":[function() {},{}]},["hiyDA","gYcKb"], "gYcKb", "parcelRequire3db1", {}, null, null, "http://localhost:1234")
+},{"@parcel/transformer-js/src/esmodule-helpers.js":"jnFvT"}],"6n0o6":[function() {},{}],"kJd1T":[function(require,module,exports,__globalThis) {
+var $parcel$ReactRefreshHelpers$44b5 = require("@parcel/transformer-react-refresh-wrap/lib/helpers/helpers.js");
+$parcel$ReactRefreshHelpers$44b5.init();
+var prevRefreshReg = globalThis.$RefreshReg$;
+var prevRefreshSig = globalThis.$RefreshSig$;
+$parcel$ReactRefreshHelpers$44b5.prelude(module);
+
+try {
+var parcelHelpers = require("@parcel/transformer-js/src/esmodule-helpers.js");
+parcelHelpers.defineInteropFlag(exports);
+var _jsxDevRuntime = require("react/jsx-dev-runtime");
+function TaskForm({ texto, setTexto, adicionarTarefa }) {
+    return /*#__PURE__*/ (0, _jsxDevRuntime.jsxDEV)("div", {
+        className: "formulario",
+        children: [
+            /*#__PURE__*/ (0, _jsxDevRuntime.jsxDEV)("input", {
+                type: "text",
+                value: texto,
+                onChange: (e)=>setTexto(e.target.value),
+                placeholder: "Digite uma tarefa"
+            }, void 0, false, {
+                fileName: "src/components/TaskForm.jsx",
+                lineNumber: 11,
+                columnNumber: 13
+            }, this),
+            /*#__PURE__*/ (0, _jsxDevRuntime.jsxDEV)("button", {
+                onClick: adicionarTarefa,
+                children: "Adicionar"
+            }, void 0, false, {
+                fileName: "src/components/TaskForm.jsx",
+                lineNumber: 20,
+                columnNumber: 13
+            }, this)
+        ]
+    }, void 0, true, {
+        fileName: "src/components/TaskForm.jsx",
+        lineNumber: 9,
+        columnNumber: 9
+    }, this);
+}
+_c = TaskForm;
+exports.default = TaskForm;
+var _c;
+$RefreshReg$(_c, "TaskForm");
+
+  $parcel$ReactRefreshHelpers$44b5.postlude(module);
+} finally {
+  globalThis.$RefreshReg$ = prevRefreshReg;
+  globalThis.$RefreshSig$ = prevRefreshSig;
+}
+},{"react/jsx-dev-runtime":"dVPUn","@parcel/transformer-js/src/esmodule-helpers.js":"jnFvT","@parcel/transformer-react-refresh-wrap/lib/helpers/helpers.js":"7h6Pi"}],"2YbFv":[function(require,module,exports,__globalThis) {
+var $parcel$ReactRefreshHelpers$b524 = require("@parcel/transformer-react-refresh-wrap/lib/helpers/helpers.js");
+$parcel$ReactRefreshHelpers$b524.init();
+var prevRefreshReg = globalThis.$RefreshReg$;
+var prevRefreshSig = globalThis.$RefreshSig$;
+$parcel$ReactRefreshHelpers$b524.prelude(module);
+
+try {
+var parcelHelpers = require("@parcel/transformer-js/src/esmodule-helpers.js");
+parcelHelpers.defineInteropFlag(exports);
+var _jsxDevRuntime = require("react/jsx-dev-runtime");
+var _taskItem = require("./TaskItem");
+var _taskItemDefault = parcelHelpers.interopDefault(_taskItem);
+function TaskList({ tarefas, concluirTarefa, removerTarefa }) {
+    return /*#__PURE__*/ (0, _jsxDevRuntime.jsxDEV)("ul", {
+        className: "lista",
+        children: tarefas.map((tarefa, indice)=>/*#__PURE__*/ (0, _jsxDevRuntime.jsxDEV)((0, _taskItemDefault.default), {
+                tarefa: tarefa,
+                indice: indice,
+                concluirTarefa: concluirTarefa,
+                removerTarefa: removerTarefa
+            }, indice, false, {
+                fileName: "src/components/TaskList.jsx",
+                lineNumber: 17,
+                columnNumber: 25
+            }, this))
+    }, void 0, false, {
+        fileName: "src/components/TaskList.jsx",
+        lineNumber: 11,
+        columnNumber: 9
+    }, this);
+}
+_c = TaskList;
+exports.default = TaskList;
+var _c;
+$RefreshReg$(_c, "TaskList");
+
+  $parcel$ReactRefreshHelpers$b524.postlude(module);
+} finally {
+  globalThis.$RefreshReg$ = prevRefreshReg;
+  globalThis.$RefreshSig$ = prevRefreshSig;
+}
+},{"react/jsx-dev-runtime":"dVPUn","./TaskItem":"hNZJN","@parcel/transformer-js/src/esmodule-helpers.js":"jnFvT","@parcel/transformer-react-refresh-wrap/lib/helpers/helpers.js":"7h6Pi"}],"hNZJN":[function(require,module,exports,__globalThis) {
+var $parcel$ReactRefreshHelpers$faf1 = require("@parcel/transformer-react-refresh-wrap/lib/helpers/helpers.js");
+$parcel$ReactRefreshHelpers$faf1.init();
+var prevRefreshReg = globalThis.$RefreshReg$;
+var prevRefreshSig = globalThis.$RefreshSig$;
+$parcel$ReactRefreshHelpers$faf1.prelude(module);
+
+try {
+var parcelHelpers = require("@parcel/transformer-js/src/esmodule-helpers.js");
+parcelHelpers.defineInteropFlag(exports);
+var _jsxDevRuntime = require("react/jsx-dev-runtime");
+function TaskItem({ tarefa, indice, concluirTarefa, removerTarefa }) {
+    return /*#__PURE__*/ (0, _jsxDevRuntime.jsxDEV)("li", {
+        className: "item",
+        children: [
+            /*#__PURE__*/ (0, _jsxDevRuntime.jsxDEV)("span", {
+                className: tarefa.concluida ? "concluida" : "",
+                children: tarefa.texto
+            }, void 0, false, {
+                fileName: "src/components/TaskItem.jsx",
+                lineNumber: 12,
+                columnNumber: 13
+            }, this),
+            /*#__PURE__*/ (0, _jsxDevRuntime.jsxDEV)("div", {
+                className: "acoes",
+                children: [
+                    /*#__PURE__*/ (0, _jsxDevRuntime.jsxDEV)("button", {
+                        onClick: ()=>concluirTarefa(indice),
+                        children: tarefa.concluida ? "Desfazer" : "Concluir"
+                    }, void 0, false, {
+                        fileName: "src/components/TaskItem.jsx",
+                        lineNumber: 24,
+                        columnNumber: 17
+                    }, this),
+                    /*#__PURE__*/ (0, _jsxDevRuntime.jsxDEV)("button", {
+                        onClick: ()=>removerTarefa(indice),
+                        children: "Remover"
+                    }, void 0, false, {
+                        fileName: "src/components/TaskItem.jsx",
+                        lineNumber: 36,
+                        columnNumber: 17
+                    }, this)
+                ]
+            }, void 0, true, {
+                fileName: "src/components/TaskItem.jsx",
+                lineNumber: 22,
+                columnNumber: 13
+            }, this)
+        ]
+    }, void 0, true, {
+        fileName: "src/components/TaskItem.jsx",
+        lineNumber: 10,
+        columnNumber: 9
+    }, this);
+}
+_c = TaskItem;
+exports.default = TaskItem;
+var _c;
+$RefreshReg$(_c, "TaskItem");
+
+  $parcel$ReactRefreshHelpers$faf1.postlude(module);
+} finally {
+  globalThis.$RefreshReg$ = prevRefreshReg;
+  globalThis.$RefreshSig$ = prevRefreshSig;
+}
+},{"react/jsx-dev-runtime":"dVPUn","@parcel/transformer-js/src/esmodule-helpers.js":"jnFvT","@parcel/transformer-react-refresh-wrap/lib/helpers/helpers.js":"7h6Pi"}]},["hiyDA","gYcKb"], "gYcKb", "parcelRequire3db1", {}, null, null, "http://localhost:1234")
 
 //# sourceMappingURL=react-todo-list.ad93b51f.js.map
