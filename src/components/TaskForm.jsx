@@ -14,6 +14,11 @@ function TaskForm({
                 onChange={(e) =>
                     setTexto(e.target.value)
                 }
+                onKeyDown={(e) => {
+                        if (e.key === "Enter") {
+                            adicionarTarefa();
+                        }
+                    }}
                 placeholder="Digite uma tarefa"
             />
 

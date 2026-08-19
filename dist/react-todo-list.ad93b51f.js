@@ -17422,7 +17422,16 @@ var _s = $RefreshSig$();
 function App() {
     _s();
     const [texto, setTexto] = (0, _react.useState)("");
-    const [tarefas, setTarefas] = (0, _react.useState)([]);
+    const [tarefas, setTarefas] = (0, _react.useState)(()=>{
+        const tarefasSalvas = localStorage.getItem("tarefas");
+        return tarefasSalvas ? JSON.parse(tarefasSalvas) : [];
+    });
+    (0, _react.useEffect)(()=>{
+        localStorage.setItem("tarefas", JSON.stringify(tarefas));
+        console.log("Tarefas salvas no localStorage:", tarefas);
+    }, [
+        tarefas
+    ]);
     function adicionarTarefa() {
         if (texto.trim() !== "") {
             if (tarefas.includes(texto)) {
@@ -17463,7 +17472,7 @@ function App() {
                 children: "Lista de Tarefas"
             }, void 0, false, {
                 fileName: "src/App.jsx",
-                lineNumber: 54,
+                lineNumber: 72,
                 columnNumber: 13
             }, this),
             /*#__PURE__*/ (0, _jsxDevRuntime.jsxDEV)((0, _taskFormDefault.default), {
@@ -17472,7 +17481,7 @@ function App() {
                 adicionarTarefa: adicionarTarefa
             }, void 0, false, {
                 fileName: "src/App.jsx",
-                lineNumber: 56,
+                lineNumber: 74,
                 columnNumber: 13
             }, this),
             /*#__PURE__*/ (0, _jsxDevRuntime.jsxDEV)("p", {
@@ -17483,7 +17492,7 @@ function App() {
                 ]
             }, void 0, true, {
                 fileName: "src/App.jsx",
-                lineNumber: 83,
+                lineNumber: 101,
                 columnNumber: 13
             }, this),
             tarefas.length === 0 && /*#__PURE__*/ (0, _jsxDevRuntime.jsxDEV)("p", {
@@ -17491,7 +17500,7 @@ function App() {
                 children: "Nenhuma tarefa cadastrada."
             }, void 0, false, {
                 fileName: "src/App.jsx",
-                lineNumber: 89,
+                lineNumber: 107,
                 columnNumber: 17
             }, this),
             /*#__PURE__*/ (0, _jsxDevRuntime.jsxDEV)((0, _taskListDefault.default), {
@@ -17500,7 +17509,7 @@ function App() {
                 removerTarefa: removerTarefa
             }, void 0, false, {
                 fileName: "src/App.jsx",
-                lineNumber: 92,
+                lineNumber: 110,
                 columnNumber: 13
             }, this),
             /*#__PURE__*/ (0, _jsxDevRuntime.jsxDEV)("p", {
@@ -17511,7 +17520,7 @@ function App() {
                 ]
             }, void 0, true, {
                 fileName: "src/App.jsx",
-                lineNumber: 138,
+                lineNumber: 156,
                 columnNumber: 13
             }, this),
             /*#__PURE__*/ (0, _jsxDevRuntime.jsxDEV)("button", {
@@ -17519,17 +17528,17 @@ function App() {
                 children: "Limpar Tarefas"
             }, void 0, false, {
                 fileName: "src/App.jsx",
-                lineNumber: 140,
+                lineNumber: 158,
                 columnNumber: 13
             }, this)
         ]
     }, void 0, true, {
         fileName: "src/App.jsx",
-        lineNumber: 53,
+        lineNumber: 71,
         columnNumber: 9
     }, this);
 }
-_s(App, "t/Hv6wFW+n3Fyk6V4zbcxpM+g8k=");
+_s(App, "/gRhMYF+bFTS1n0CxGs6TzXWr9s=");
 _c = App;
 exports.default = App;
 var _c;
@@ -19867,6 +19876,9 @@ function TaskForm({ texto, setTexto, adicionarTarefa }) {
                 type: "text",
                 value: texto,
                 onChange: (e)=>setTexto(e.target.value),
+                onKeyDown: (e)=>{
+                    if (e.key === "Enter") adicionarTarefa();
+                },
                 placeholder: "Digite uma tarefa"
             }, void 0, false, {
                 fileName: "src/components/TaskForm.jsx",
@@ -19878,7 +19890,7 @@ function TaskForm({ texto, setTexto, adicionarTarefa }) {
                 children: "Adicionar"
             }, void 0, false, {
                 fileName: "src/components/TaskForm.jsx",
-                lineNumber: 20,
+                lineNumber: 25,
                 columnNumber: 13
             }, this)
         ]

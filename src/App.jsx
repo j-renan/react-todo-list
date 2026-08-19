@@ -1,4 +1,4 @@
-import { useState } from "react";
+import { useState, useEffect } from "react";
 import "./App.css";
 import TaskForm from "./components/TaskForm";
 import TaskList from "./components/TaskList";
@@ -6,7 +6,24 @@ import TaskList from "./components/TaskList";
 function App() {
 
     const [texto, setTexto] = useState("");
-    const [tarefas, setTarefas] = useState([]);
+    const [tarefas, setTarefas] = useState(
+        () => {
+            const tarefasSalvas =
+                localStorage.getItem("tarefas");
+            return tarefasSalvas
+                ? JSON.parse(tarefasSalvas)
+                : [];
+        }
+    );
+
+
+    useEffect(() => {
+                localStorage.setItem(
+                    "tarefas",
+                    JSON.stringify(tarefas)
+                );
+                console.log("Tarefas salvas no localStorage:", tarefas);
+            }, [tarefas]);
 
     function adicionarTarefa() {
         if (texto.trim() !== "") {
@@ -17,7 +34,8 @@ function App() {
             setTarefas([...tarefas, {
                 texto: texto,
                 concluida: false
-            }]);
+            }]);            
+
             setTexto("");
         }
     }
